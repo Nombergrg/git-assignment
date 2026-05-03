@@ -1,0 +1,21 @@
+git init → initializes a new Git repository
+
+git add . → adds all files to staging area
+
+git commit -m "message" → saves changes to repository
+
+git branch feature → creates a new branch
+
+git checkout feature → switches to feature branch
+
+git checkout master → switches back to main branch
+
+git merge feature → merges feature branch into master
+
+git log --oneline --graph --all → shows commit history
+
+git reset --soft HEAD~1 → undo last commit without deleting changes
+
+git remote add origin URL → connects local repo to GitHub
+
+git push -u origin master → pushes code to GitHub
